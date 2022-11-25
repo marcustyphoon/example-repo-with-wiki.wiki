@@ -35,7 +35,7 @@ Available preferences:
 
 - <details>
     <summary>Toggle: <b>Remove the coloured shadow from focused posts</b></summary>
-    <p>Removes the effect that appears when you use J/K hotkeys to scroll.</p>
+    <p>Removes the effect that appears when you click a post or use J/K hotkeys to scroll.</p>
     <img width="660" src="https://user-images.githubusercontent.com/8336245/203945685-87f391f9-d980-4a8e-9496-99dc9bef0a0e.png">
   </details>
 
