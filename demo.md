@@ -51,6 +51,7 @@ Available preferences:
     <img width="660" src="https://user-images.githubusercontent.com/8336245/203946944-f43d1160-a026-4c70-9f73-d24b6abb28ee.png">
   </details>
 
+<!--
 - <details>
     <summary>Toggle: <b>Hide mini-follow buttons on posts</b></summary>
 
@@ -87,7 +88,7 @@ Available preferences:
   </details>
 
 
-<!--
+
 ---
 
 XKit Rewritten is a bundled collection of scripts, none of which are enabled by default. This page details the behaviour of each one.
